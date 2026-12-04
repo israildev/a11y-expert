@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.views
+package dev.a11yexpert.sample.views
 
 import android.graphics.Color
 import android.os.Bundle
@@ -9,8 +9,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import dev.a11ydoctor.sample.databinding.ActivityOrdersBinding
-import dev.a11ydoctor.sample.databinding.ItemOrderBinding
+import dev.a11yexpert.sample.databinding.ActivityOrdersBinding
+import dev.a11yexpert.sample.databinding.ItemOrderBinding
 
 data class Order(val id: Int, val title: String, val date: String, val price: String, val delivered: Boolean)
 

@@ -114,7 +114,7 @@ ViewCompat.setStateDescription(
 - **Changing the label instead of the state** for toggles: "Add to favorites" ↔ "Remove from favorites" can work, but do not combine it with a state too ("Remove from favorites, checked" is confusing). Pick one approach.
 - **Hardcoded strings**: break localization.
 - **Visual-only enlargement**: making the icon bigger without enlarging the clickable area does not help.
-- **Same label for different buttons in a list**: "Delete" ×20. Google's guidance is that each description should be unique. Add context: `"Delete ${item.title}"`, or use custom actions on the row (see the `a11y-doctor:list-item-card` skill).
+- **Same label for different buttons in a list**: "Delete" ×20. Google's guidance is that each description should be unique. Add context: `"Delete ${item.title}"`, or use custom actions on the row (see the `a11y-expert:list-item-card` skill).
 
 ## Verify
 - TalkBack: swipe to the button and listen; double-tap triggers the action.

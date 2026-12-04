@@ -1,11 +1,11 @@
-# Android accessibility guidance (a11y-doctor)
+# Android accessibility guidance (a11y-expert)
 
 When working on Android UI code (Jetpack Compose or Views/XML), follow this guidance for
 accessibility and TalkBack support.
 
 Before proposing an accessibility fix, read the relevant file:
 
-- Principles, answer format, Compose ↔ View API cheat sheet and sources: `skills/a11y-doctor/SKILL.md`
+- Principles, answer format, Compose ↔ View API cheat sheet and sources: `skills/a11y-expert/SKILL.md`
 - Patterns (one folder per pattern, content in `SKILL.md`):
   - `skills/icon-button/`: icon-only buttons and toggles
   - `skills/list-item-card/`: list items, cards, secondary and swipe actions

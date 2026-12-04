@@ -85,7 +85,7 @@ Column(Modifier.selectableGroup()) {                // groups options for TalkBa
 }
 ```
 
-Segmented control or filter chips with single choice: treat as a radio group (`selectableGroup` + `selectable(role = Role.RadioButton)`, or `Role.Tab` if it switches content; see the `a11y-doctor:tabs-navigation` skill). Multi-select chips: `FilterChip` already exposes selected state. For custom chips use `toggleable(role = Role.Checkbox)`.
+Segmented control or filter chips with single choice: treat as a radio group (`selectableGroup` + `selectable(role = Role.RadioButton)`, or `Role.Tab` if it switches content; see the `a11y-expert:tabs-navigation` skill). Multi-select chips: `FilterChip` already exposes selected state. For custom chips use `toggleable(role = Role.Checkbox)`.
 
 Custom state wording (when "on/off" is not enough, e.g. "Muted"): `Modifier.semantics { stateDescription = "Muted" }`.
 

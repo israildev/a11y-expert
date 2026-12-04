@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "dev.a11ydoctor.sample"
+    namespace = "dev.a11yexpert.sample"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "dev.a11ydoctor.sample"
+        applicationId = "dev.a11yexpert.sample"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

@@ -1,12 +1,12 @@
 {
-  "name": "a11y-doctor",
+  "name": "a11y-expert",
   "description": "Android accessibility expert plugin: TalkBack-focused fixes for Jetpack Compose and Android Views.",
   "owner": {
     "name": "Israil Zarbaliev"
   },
   "plugins": [
     {
-      "name": "a11y-doctor",
+      "name": "a11y-expert",
       "source": "./",
       "description": "Android accessibility expert for Jetpack Compose and Android Views: TalkBack-focused fixes with explanations."
     }

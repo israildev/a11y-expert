@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.compose
+package dev.a11yexpert.sample.compose
 
 import android.widget.Toast
 import androidx.compose.foundation.Image
@@ -35,7 +35,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import dev.a11ydoctor.sample.R
+import dev.a11yexpert.sample.R
 
 data class Product(val id: Int, val title: String, val subtitle: String, val price: String)
 

@@ -4,7 +4,7 @@
 >
 > **Correction:** the original key had **8** critical issues, not 11 (the stated total was a counting error). "Critical found 11 / 11" below should read **8 / 8**. In v1, S2 was rated Major. The tables below keep the original scoring against 35.
 
-- **Run:** `claude --plugin-dir .. -p "/a11y-doctor:a11y-audit app/src/main"` from `sample-app/` (Claude Code 2.1.336, Opus 5.5, plugin v0.1.0)
+- **Run:** `claude --plugin-dir .. -p "/a11y-expert:a11y-audit app/src/main"` from `sample-app/` (Claude Code 2.1.336, Opus 5.5, plugin v0.1.0)
 - **Full report:** [2026-12-04-audit-report.md](2026-12-04-audit-report.md)
 - **Caveat:** the auditor could not read the skill's reference files in this run (they were outside the working directory and the headless run cannot grant permission). It worked from SKILL.md and the code only. Since then, the API cheat sheet has moved into SKILL.md, and the recommended run is from the repo root.
 
@@ -25,7 +25,7 @@
 
 # Re-run (v2): 2026-12-04
 
-- **Run:** `claude --plugin-dir . -p "/a11y-doctor:a11y-audit sample-app/app/src/main"` from the repo root
+- **Run:** `claude --plugin-dir . -p "/a11y-expert:a11y-audit sample-app/app/src/main"` from the repo root
 - **Changes since v1:** API cheat sheet moved into SKILL.md; run from the repo root so the pattern files are readable
 - **Full report:** [2026-12-04-audit-report-v2.md](2026-12-04-audit-report-v2.md)
 - **Reference files read:** yes. All 3 patterns and `sources.md`.
@@ -50,7 +50,7 @@
 
 # v3: 6 screens: 2026-12-04
 
-- **Run:** `claude --plugin-dir . -p "/a11y-doctor:a11y-audit sample-app/app/src/main"` from the repo root, with 8 patterns and the Shop and Settings screens added
+- **Run:** `claude --plugin-dir . -p "/a11y-expert:a11y-audit sample-app/app/src/main"` from the repo root, with 8 patterns and the Shop and Settings screens added
 - **Full report:** [2026-12-04-audit-report-v3.md](2026-12-04-audit-report-v3.md)
 - **Reference files read:** yes
 
@@ -74,7 +74,7 @@
 
 # v4: plugin 0.2.0, installed from GitHub: 2026-12-04
 
-- **Run:** `claude -p "/a11y-doctor:a11y-audit app/src/main"` from inside `sample-app/`, using the plugin installed from the marketplace (no `--plugin-dir`). The plugin files and the answer key were both outside the working directory.
+- **Run:** `claude -p "/a11y-expert:a11y-audit app/src/main"` from inside `sample-app/`, using the plugin installed from the marketplace (no `--plugin-dir`). The plugin files and the answer key were both outside the working directory.
 - **Full report:** [2026-12-04-audit-report-v4-0.2.0.md](2026-12-04-audit-report-v4-0.2.0.md)
 - **Changes since v3:** patterns are separate skills, so no file permission is needed. The auditor's Critical definition now has examples.
 - **Pattern access:** no permission errors. Findings cite pattern skills.

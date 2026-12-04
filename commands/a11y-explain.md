@@ -3,7 +3,7 @@ description: Explain why TalkBack announces (or does not announce) something the
 argument-hint: <what TalkBack says, plus the code or component>
 ---
 
-Use the a11y-doctor skill, and load the pattern skill that matches the component.
+Use the a11y-expert skill, and load the pattern skill that matches the component.
 
 Explain this TalkBack behavior: $ARGUMENTS
 

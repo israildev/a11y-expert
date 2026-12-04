@@ -1,6 +1,6 @@
 ## Accessibility audit: `sample-app/app/src/main` (Compose + Views)
 
-The pattern files and `sources.md` were read, so every finding below is based on a curated pattern. All locations are relative to `sample-app/app/src/main/`. Compose files are in `java/dev/a11ydoctor/sample/compose/` and Views code is in `java/dev/a11ydoctor/sample/views/`. `MainActivity.kt` (the entry menu) has no problems. The TalkBack wording below is approximate. It changes with TalkBack version, language and settings.
+The pattern files and `sources.md` were read, so every finding below is based on a curated pattern. All locations are relative to `sample-app/app/src/main/`. Compose files are in `java/dev/a11yexpert/sample/compose/` and Views code is in `java/dev/a11yexpert/sample/views/`. `MainActivity.kt` (the entry menu) has no problems. The TalkBack wording below is approximate. It changes with TalkBack version, language and settings.
 
 **Totals:** 9 Critical, 23 Major, 4 Minor. All the fixes below use new string resources (names like `R.string.action_delete`) that you will need to add.
 
@@ -542,7 +542,7 @@ Snackbar.make(binding.root, R.string.cache_cleared, Snackbar.LENGTH_SHORT).show(
 
 ### 34. Screens are not titled  (Minor)
 **File:** AndroidManifest.xml:19-22 (no `android:label`); ComposeDemoActivity.kt:20-28 (one activity hosts three screens)
-**TalkBack now:** Every screen opens as "a11y-doctor sample".
+**TalkBack now:** Every screen opens as "a11y-expert sample".
 **Fix:** Add `android:label="@string/title_orders"` (and the same for the other activities). In `ComposeDemoActivity`, call `title = getString(...)` for each `screen`. Avoid also adding a `paneTitle`, or the screen will be announced twice.
 
 ### 35. Toast repeats the switch state  (Minor)
@@ -579,14 +579,14 @@ To catch regressions:
 - WCAG 2.2: https://www.w3.org/TR/WCAG22/
 
 **Files reviewed** (all under `sample-app/app/src/main/`):
-- `java/dev/a11ydoctor/sample/MainActivity.kt`
-- `java/dev/a11ydoctor/sample/compose/ProductListScreen.kt`
-- `java/dev/a11ydoctor/sample/compose/SignUpScreen.kt`
-- `java/dev/a11ydoctor/sample/compose/ShopScreen.kt`
-- `java/dev/a11ydoctor/sample/compose/ComposeDemoActivity.kt`
-- `java/dev/a11ydoctor/sample/views/OrdersActivity.kt`
-- `java/dev/a11ydoctor/sample/views/LoginActivity.kt`
-- `java/dev/a11ydoctor/sample/views/SettingsActivity.kt`
+- `java/dev/a11yexpert/sample/MainActivity.kt`
+- `java/dev/a11yexpert/sample/compose/ProductListScreen.kt`
+- `java/dev/a11yexpert/sample/compose/SignUpScreen.kt`
+- `java/dev/a11yexpert/sample/compose/ShopScreen.kt`
+- `java/dev/a11yexpert/sample/compose/ComposeDemoActivity.kt`
+- `java/dev/a11yexpert/sample/views/OrdersActivity.kt`
+- `java/dev/a11yexpert/sample/views/LoginActivity.kt`
+- `java/dev/a11yexpert/sample/views/SettingsActivity.kt`
 - `res/layout/activity_orders.xml`
 - `res/layout/item_order.xml`
 - `res/layout/activity_login.xml`

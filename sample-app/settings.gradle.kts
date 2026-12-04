@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "a11y-doctor-sample"
+rootProject.name = "a11y-expert-sample"
 include(":app")

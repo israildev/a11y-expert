@@ -1,11 +1,11 @@
-package dev.a11ydoctor.sample.fixed.views
+package dev.a11yexpert.sample.fixed.views
 
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
-import dev.a11ydoctor.sample.R
-import dev.a11ydoctor.sample.databinding.ActivityLoginFixedBinding
+import dev.a11yexpert.sample.R
+import dev.a11yexpert.sample.databinding.ActivityLoginFixedBinding
 
 class LoginFixedActivity : AppCompatActivity() {
 

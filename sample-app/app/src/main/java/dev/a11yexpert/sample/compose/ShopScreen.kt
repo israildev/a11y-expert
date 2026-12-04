@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.compose
+package dev.a11yexpert.sample.compose
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
@@ -39,7 +39,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import dev.a11ydoctor.sample.R
+import dev.a11yexpert.sample.R
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 

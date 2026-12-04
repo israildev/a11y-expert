@@ -400,15 +400,15 @@ Points to check on a device:
 - Test accessibility: https://developer.android.com/guide/topics/ui/accessibility/testing
 
 **Files reviewed** (all under `sample-app/app/src/main/`):
-- `java/dev/a11ydoctor/sample/compose/ProductListScreen.kt`
-- `java/dev/a11ydoctor/sample/compose/SignUpScreen.kt`
-- `java/dev/a11ydoctor/sample/views/OrdersActivity.kt`
-- `java/dev/a11ydoctor/sample/views/LoginActivity.kt`
+- `java/dev/a11yexpert/sample/compose/ProductListScreen.kt`
+- `java/dev/a11yexpert/sample/compose/SignUpScreen.kt`
+- `java/dev/a11yexpert/sample/views/OrdersActivity.kt`
+- `java/dev/a11yexpert/sample/views/LoginActivity.kt`
 - `res/layout/activity_orders.xml`
 - `res/layout/item_order.xml`
 - `res/layout/activity_login.xml`
-- `java/dev/a11ydoctor/sample/MainActivity.kt` (no issues)
-- `java/dev/a11ydoctor/sample/compose/ComposeDemoActivity.kt` (no issues)
+- `java/dev/a11yexpert/sample/MainActivity.kt` (no issues)
+- `java/dev/a11yexpert/sample/compose/ComposeDemoActivity.kt` (no issues)
 
 ---
 

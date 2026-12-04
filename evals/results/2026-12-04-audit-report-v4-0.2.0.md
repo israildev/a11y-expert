@@ -38,7 +38,7 @@ I read every source and layout file. `MainActivity.kt` (the menu) has no problem
 | 30 | Minor | All demo screens | Screen and section titles are not headings | headings-structure / 1.3.1, 2.4.6 |
 | 31 | Minor | AndroidManifest.xml:19-22 | Activities have no labels, so every screen is announced as the app name | headings-structure / 2.4.2 |
 | 32 | Minor | views/SettingsActivity.kt:24-26 | "On"/"Off" toast repeats the switch's own state announcement | loading-status / double announcement |
-| 33 | Minor | All demo screens | User-facing strings are hard-coded, including labels | a11y-doctor principles (Localize) |
+| 33 | Minor | All demo screens | User-facing strings are hard-coded, including labels | a11y-expert principles (Localize) |
 
 ---
 
@@ -450,7 +450,7 @@ Delete the `error` TextView and the `announceForAccessibility` call.
 
 ### 31. Screen titles  (Minor)
 **File:** AndroidManifest.xml:19-22
-**TalkBack now:** Every screen is announced as "a11y-doctor sample". `ComposeDemoActivity` hosts three different screens under one title.
+**TalkBack now:** Every screen is announced as "a11y-expert sample". `ComposeDemoActivity` hosts three different screens under one title.
 **Fix:** Add `android:label="@string/title_orders"` (and the same for the other activities). In `ComposeDemoActivity`, call `setTitle(...)` for each screen, or set `Modifier.semantics { paneTitle = ... }` on each screen root. Avoid announcing the title twice.
 
 ### 32. Redundant "On"/"Off" toast  (Minor)

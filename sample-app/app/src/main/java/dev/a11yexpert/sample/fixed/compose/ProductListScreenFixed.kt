@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.fixed.compose
+package dev.a11yexpert.sample.fixed.compose
 
 import android.widget.Toast
 import androidx.compose.foundation.Image
@@ -49,8 +49,8 @@ import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
-import dev.a11ydoctor.sample.R
-import dev.a11ydoctor.sample.compose.Product
+import dev.a11yexpert.sample.R
+import dev.a11yexpert.sample.compose.Product
 import kotlinx.coroutines.launch
 
 private val fixedProducts = listOf(

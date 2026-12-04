@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.fixed.compose
+package dev.a11yexpert.sample.fixed.compose
 
 import android.widget.Toast
 import androidx.compose.foundation.layout.Arrangement
@@ -38,7 +38,7 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
-import dev.a11ydoctor.sample.R
+import dev.a11yexpert.sample.R
 
 @Composable
 fun SignUpScreenFixed(onBack: () -> Unit) {

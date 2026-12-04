@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.fixed.views
+package dev.a11yexpert.sample.fixed.views
 
 import android.os.Bundle
 import android.os.Handler
@@ -12,8 +12,8 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.android.material.materialswitch.MaterialSwitch
 import com.google.android.material.snackbar.Snackbar
-import dev.a11ydoctor.sample.R
-import dev.a11ydoctor.sample.databinding.ActivitySettingsFixedBinding
+import dev.a11yexpert.sample.R
+import dev.a11yexpert.sample.databinding.ActivitySettingsFixedBinding
 
 class SettingsFixedActivity : AppCompatActivity() {
 

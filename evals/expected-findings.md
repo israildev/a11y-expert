@@ -1,7 +1,7 @@
 # Expected findings for `sample-app`
 
 This is the answer key for the intentionally broken screens in `sample-app/`.
-Use it to check how well `/a11y-doctor:a11y-audit` (or any other tool) finds the issues.
+Use it to check how well `/a11y-expert:a11y-audit` (or any other tool) finds the issues.
 
 > Keep this file **outside** the audited folder and don't hint at issues in code comments, or the eval is meaningless.
 

@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.fixed.compose
+package dev.a11yexpert.sample.fixed.compose
 
 import android.content.Context
 import android.content.Intent
@@ -25,7 +25,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import dev.a11ydoctor.sample.R
+import dev.a11yexpert.sample.R
 
 /** Hosts the fixed Compose screens. Each screen sets its own window title, so TalkBack announces it. */
 class FixedComposeActivity : ComponentActivity() {

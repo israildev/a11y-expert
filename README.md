@@ -1,4 +1,4 @@
-# a11y-doctor 🩺
+# a11y-expert
 
 **An Android accessibility expert for AI coding assistants.**
 It doesn't just tell you *that* something is inaccessible — it shows you **how to fix it correctly**, for both **Jetpack Compose** and **Android Views**, and what **TalkBack** announces before and after.
@@ -12,18 +12,18 @@ It doesn't just tell you *that* something is inaccessible — it shows you **how
 
 Linters and scanners (Android Lint, Accessibility Scanner, ATF) are great at finding problems.
 The hard part is knowing the *right* fix — and not making things worse with double announcements,
-hidden actions or broken touch behavior. a11y-doctor is a curated catalog of fixes built on
+hidden actions or broken touch behavior. a11y-expert is a curated catalog of fixes built on
 Google's Android accessibility guidance, Material Design and WCAG 2.2.
 
 ## What's inside
 
 | | |
 |---|---|
-| `/a11y-doctor:a11y-fix <component or issue>` | Correct fix with explanation, Compose and Views |
-| `/a11y-doctor:a11y-audit <file / folder / diff>` | Prioritized audit report with fixes |
-| `/a11y-doctor:a11y-explain <what TalkBack says>` | Why TalkBack announces it that way |
+| `/a11y-expert:a11y-fix <component or issue>` | Correct fix with explanation, Compose and Views |
+| `/a11y-expert:a11y-audit <file / folder / diff>` | Prioritized audit report with fixes |
+| `/a11y-expert:a11y-explain <what TalkBack says>` | Why TalkBack announces it that way |
 | `a11y-auditor` agent | Reviews screens or merge requests |
-| Pattern skills | 8 UI patterns, each its own skill (`a11y-doctor:icon-button`, `a11y-doctor:custom-toggle`, …), loaded automatically when relevant |
+| Pattern skills | 8 UI patterns, each its own skill (`a11y-expert:icon-button`, `a11y-expert:custom-toggle`, …), loaded automatically when relevant |
 | Core skill | Principles, answer format, Compose ↔ View API cheat sheet, sources |
 
 ### Pattern catalog
@@ -48,11 +48,11 @@ Google's Android accessibility guidance, Material Design and WCAG 2.2.
 ### Claude Code
 
 ```
-/plugin marketplace add israildev/a11y-doctor
-/plugin install a11y-doctor@a11y-doctor
+/plugin marketplace add israildev/a11y-expert
+/plugin install a11y-expert@a11y-expert
 ```
 
-Commands are namespaced: `/a11y-doctor:a11y-fix`, `/a11y-doctor:a11y-audit`, `/a11y-doctor:a11y-explain`.
+Commands are namespaced: `/a11y-expert:a11y-fix`, `/a11y-expert:a11y-audit`, `/a11y-expert:a11y-explain`.
 
 ### Other assistants (Cursor, Copilot, Gemini CLI, Codex…)
 
@@ -61,7 +61,7 @@ The knowledge base is plain Markdown. Copy or submodule this repo and point your
 
 ## Try it on the sample app
 
-[`sample-app/`](sample-app) is a small Android app. Every screen comes in **two versions**: one with intentional accessibility issues, and a fixed one built with the a11y-doctor patterns (package [`fixed/`](sample-app/app/src/main/java/dev/a11ydoctor/sample/fixed)). Open both with TalkBack on and hear the difference.
+[`sample-app/`](sample-app) is a small Android app. Every screen comes in **two versions**: one with intentional accessibility issues, and a fixed one built with the a11y-expert patterns (package [`fixed/`](sample-app/app/src/main/java/dev/a11yexpert/sample/fixed)). Open both with TalkBack on and hear the difference.
 
 | Screen | Stack | What's broken (examples) |
 |---|---|---|
@@ -73,7 +73,7 @@ The knowledge base is plain Markdown. Copy or submodule this repo and point your
 | Settings | Views | unlabeled switches, custom radio list, in-window confirm overlay, silent progress |
 
 ```bash
-claude --plugin-dir .           # from the repo root, then: /a11y-doctor:a11y-audit sample-app/app/src/main
+claude --plugin-dir .           # from the repo root, then: /a11y-expert:a11y-audit sample-app/app/src/main
 ```
 
 To compare both versions with TalkBack on a device:
@@ -93,7 +93,7 @@ What TalkBack says after → Pitfalls → How to verify → References (WCAG, An
 
 Color contrast and color choices are out of scope for now.
 
-a11y-doctor reviews code. It does **not** replace testing with TalkBack on a real device, and
+a11y-expert reviews code. It does **not** replace testing with TalkBack on a real device, and
 ideally with people with disabilities. TalkBack wording varies by version, language and settings.
 
 ## Contributing

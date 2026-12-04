@@ -1,11 +1,11 @@
-package dev.a11ydoctor.sample.views
+package dev.a11yexpert.sample.views
 
 import android.os.Bundle
 import android.text.InputType
 import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import dev.a11ydoctor.sample.databinding.ActivityLoginBinding
+import dev.a11yexpert.sample.databinding.ActivityLoginBinding
 
 class LoginActivity : AppCompatActivity() {
 

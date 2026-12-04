@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">a11y-doctor sample</string>
-    <string name="menu_title">a11y-doctor sample screens</string>
-    <string name="menu_subtitle">Every screen comes in two versions: with accessibility issues and fixed. Turn on TalkBack and compare them. Run /a11y-doctor:a11y-audit on a version with issues and compare with evals/expected-findings.md.</string>
+    <string name="app_name">a11y-expert sample</string>
+    <string name="menu_title">a11y-expert sample screens</string>
+    <string name="menu_subtitle">Every screen comes in two versions: with accessibility issues and fixed. Turn on TalkBack and compare them. Run /a11y-expert:a11y-audit on a version with issues and compare with evals/expected-findings.md.</string>
     <string name="menu_products">Products list (Compose)</string>
     <string name="menu_signup">Sign-up form (Compose)</string>
     <string name="menu_orders">Orders list (Views)</string>

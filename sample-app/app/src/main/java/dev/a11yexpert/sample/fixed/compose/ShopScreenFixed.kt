@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.fixed.compose
+package dev.a11yexpert.sample.fixed.compose
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -58,7 +58,7 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import dev.a11ydoctor.sample.R
+import dev.a11yexpert.sample.R
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 

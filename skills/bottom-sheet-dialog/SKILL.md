@@ -119,7 +119,7 @@ Add a labeled close button in the sheet header, and handle back with an `OnBackP
 - **Drag-only or scrim-only dismissal**: no close button, no back handling.
 - **Replacing the Material drag handle** with a plain `Box`: you lose its expand/collapse/dismiss actions.
 - **Title not marked as a heading**, or no title at all.
-- **Using a dialog for non-blocking info**: prefer a snackbar (see the `a11y-doctor:loading-status` skill).
+- **Using a dialog for non-blocking info**: prefer a snackbar (see the `a11y-expert:loading-status` skill).
 - **Focus lost on close**: focus jumps to the top of the screen. Verify where it lands, and keep the trigger element in the layout.
 - **Nested scrolling content without a scroll action**: use standard scrollable containers so TalkBack can scroll them.
 

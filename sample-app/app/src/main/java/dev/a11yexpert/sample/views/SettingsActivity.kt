@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.views
+package dev.a11yexpert.sample.views
 
 import android.os.Bundle
 import android.os.Handler
@@ -6,8 +6,8 @@ import android.os.Looper
 import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import dev.a11ydoctor.sample.databinding.ActivitySettingsBinding
-import dev.a11ydoctor.sample.databinding.ItemThemeOptionBinding
+import dev.a11yexpert.sample.databinding.ActivitySettingsBinding
+import dev.a11yexpert.sample.databinding.ItemThemeOptionBinding
 
 class SettingsActivity : AppCompatActivity() {
 

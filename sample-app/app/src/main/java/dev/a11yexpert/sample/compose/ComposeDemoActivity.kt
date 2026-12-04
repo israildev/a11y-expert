@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.compose
+package dev.a11yexpert.sample.compose
 
 import android.content.Context
 import android.content.Intent

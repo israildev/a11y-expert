@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample
+package dev.a11yexpert.sample
 
 import android.content.Intent
 import android.os.Bundle
@@ -25,14 +25,14 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
-import dev.a11ydoctor.sample.compose.ComposeDemoActivity
-import dev.a11ydoctor.sample.fixed.compose.FixedComposeActivity
-import dev.a11ydoctor.sample.fixed.views.LoginFixedActivity
-import dev.a11ydoctor.sample.fixed.views.OrdersFixedActivity
-import dev.a11ydoctor.sample.fixed.views.SettingsFixedActivity
-import dev.a11ydoctor.sample.views.LoginActivity
-import dev.a11ydoctor.sample.views.OrdersActivity
-import dev.a11ydoctor.sample.views.SettingsActivity
+import dev.a11yexpert.sample.compose.ComposeDemoActivity
+import dev.a11yexpert.sample.fixed.compose.FixedComposeActivity
+import dev.a11yexpert.sample.fixed.views.LoginFixedActivity
+import dev.a11yexpert.sample.fixed.views.OrdersFixedActivity
+import dev.a11yexpert.sample.fixed.views.SettingsFixedActivity
+import dev.a11yexpert.sample.views.LoginActivity
+import dev.a11yexpert.sample.views.OrdersActivity
+import dev.a11yexpert.sample.views.SettingsActivity
 
 /**
  * Entry menu. This screen itself is accessible. Every demo screen opens in two versions:

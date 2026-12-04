@@ -1,4 +1,4 @@
-package dev.a11ydoctor.sample.fixed.views
+package dev.a11yexpert.sample.fixed.views
 
 import android.content.res.ColorStateList
 import android.graphics.Color
@@ -12,10 +12,10 @@ import androidx.core.view.accessibility.AccessibilityNodeInfoCompat.Accessibilit
 import androidx.recyclerview.widget.ItemTouchHelper
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import dev.a11ydoctor.sample.R
-import dev.a11ydoctor.sample.databinding.ActivityOrdersFixedBinding
-import dev.a11ydoctor.sample.databinding.ItemOrderFixedBinding
-import dev.a11ydoctor.sample.views.Order
+import dev.a11yexpert.sample.R
+import dev.a11yexpert.sample.databinding.ActivityOrdersFixedBinding
+import dev.a11yexpert.sample.databinding.ItemOrderFixedBinding
+import dev.a11yexpert.sample.views.Order
 
 class OrdersFixedActivity : AppCompatActivity() {
 

@@ -1,6 +1,6 @@
 ## Accessibility audit: sample-app/app/src/main (Compose and Views)
 
-**Read this first:** I couldn't read the skill's reference files. `../skills/a11y-doctor/references/apis.md`, `sources.md` and `patterns/*.md` are outside this session's allowed directory, so every request to open them was denied. The findings and fixes below come from reading the source code. I only used APIs I'm sure exist, and I cited official Android doc URLs and WCAG 2.2 success criteria directly, not entries from `sources.md`. Please check the citations and fixes against the pattern files before acting on them. I also did not open `evals/expected-findings.md`, so this audit was done without seeing the expected answers.
+**Read this first:** I couldn't read the skill's reference files. `../skills/a11y-expert/references/apis.md`, `sources.md` and `patterns/*.md` are outside this session's allowed directory, so every request to open them was denied. The findings and fixes below come from reading the source code. I only used APIs I'm sure exist, and I cited official Android doc URLs and WCAG 2.2 success criteria directly, not entries from `sources.md`. Please check the citations and fixes against the pattern files before acting on them. I also did not open `evals/expected-findings.md`, so this audit was done without seeing the expected answers.
 
 TalkBack wording below is approximate. It varies by TalkBack version, language and settings.
 
@@ -32,7 +32,7 @@ TalkBack wording below is approximate. It varies by TalkBack version, language a
 ---
 
 ### 1. Swipe-to-delete has no accessibility action  (Critical)
-**File:** `sample-app/app/src/main/java/dev/a11ydoctor/sample/compose/ProductListScreen.kt:87-114`
+**File:** `sample-app/app/src/main/java/dev/a11yexpert/sample/compose/ProductListScreen.kt:87-114`
 **Problem:** The only way to delete a product is a swipe. TalkBack takes over swipe gestures, and switch or keyboard users can't swipe at all, so deleting can't be done.
 **TalkBack now:** roughly "Coffee beans, Arabica, 1 kg, double tap to activate". No delete option is offered.
 **Fix:** add a custom action next to the swipe.
@@ -97,7 +97,7 @@ Row(
 **Reference:** https://developer.android.com/develop/ui/compose/accessibility/semantics ; WCAG 2.2 SC 4.1.2, SC 2.5.8.
 
 ### 4. Orders swipe-to-cancel has no accessibility action  (Critical)
-**File:** `sample-app/app/src/main/java/dev/a11ydoctor/sample/views/OrdersActivity.kt:37-50`
+**File:** `sample-app/app/src/main/java/dev/a11yexpert/sample/views/OrdersActivity.kt:37-50`
 **TalkBack now:** no way to cancel an order.
 **Fix:** route swipe and action through one callback, and clear the old action on rebind.
 ```kotlin
@@ -346,14 +346,14 @@ Every label, title, error and toast in the four demo screens is hardcoded: "back
 All of these need checking on a device with TalkBack and Accessibility Scanner. Static review does not replace testing with TalkBack and, ideally, with people with disabilities.
 
 Files reviewed (all under `sample-app/app/src/main/`):
-- `java/dev/a11ydoctor/sample/compose/ProductListScreen.kt`
-- `java/dev/a11ydoctor/sample/compose/SignUpScreen.kt`
-- `java/dev/a11ydoctor/sample/views/OrdersActivity.kt`
-- `java/dev/a11ydoctor/sample/views/LoginActivity.kt`
+- `java/dev/a11yexpert/sample/compose/ProductListScreen.kt`
+- `java/dev/a11yexpert/sample/compose/SignUpScreen.kt`
+- `java/dev/a11yexpert/sample/views/OrdersActivity.kt`
+- `java/dev/a11yexpert/sample/views/LoginActivity.kt`
 - `res/layout/activity_login.xml`
 - `res/layout/activity_orders.xml`
 - `res/layout/item_order.xml`
-- `java/dev/a11ydoctor/sample/MainActivity.kt` (no issues)
+- `java/dev/a11yexpert/sample/MainActivity.kt` (no issues)
 
 ---
 
