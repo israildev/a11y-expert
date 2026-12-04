@@ -11,7 +11,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.selection.toggleable
@@ -49,8 +49,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.CollectionItemInfo
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.collectionItemInfo
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
@@ -184,8 +186,19 @@ fun ShopScreenFixed(onBack: () -> Unit) {
                     )
                 } else {
                     LazyColumn {
-                        items(results) { item ->
-                            Text(item, modifier = Modifier.padding(16.dp))
+                        itemsIndexed(results) { index, item ->
+                            // Position in the list: "Green tea, 2 of 6" (wording depends on TalkBack settings).
+                            Text(
+                                item,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .semantics {
+                                        collectionItemInfo = CollectionItemInfo(
+                                            rowIndex = index, rowSpan = 1, columnIndex = 0, columnSpan = 1
+                                        )
+                                    }
+                                    .padding(16.dp)
+                            )
                         }
                     }
                 }

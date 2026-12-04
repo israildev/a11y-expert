@@ -1,6 +1,6 @@
 {
   "name": "a11y-doctor",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Android accessibility expert: finds TalkBack and accessibility issues and shows the correct fix for both Jetpack Compose and Android Views, with what TalkBack announces before and after.",
   "author": {
     "name": "Israil Zarbaliev"

@@ -14,7 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -41,8 +41,10 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.CollectionItemInfo
 import androidx.compose.ui.semantics.CustomAccessibilityAction
 import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.collectionItemInfo
 import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -99,7 +101,7 @@ fun ProductListScreenFixed(onBack: () -> Unit) {
         }
     ) { padding ->
         LazyColumn(Modifier.padding(padding)) {
-            items(products, key = { it.id }) { product ->
+            itemsIndexed(products, key = { _, item -> item.id }) { index, product ->
                 val dismissState = rememberSwipeToDismissBoxState()
                 LaunchedEffect(dismissState.currentValue) {
                     if (dismissState.currentValue == SwipeToDismissBoxValue.EndToStart) delete(product)
@@ -122,6 +124,7 @@ fun ProductListScreenFixed(onBack: () -> Unit) {
                 ) {
                     ProductRowFixed(
                         product = product,
+                        index = index,
                         isFavorite = favorites[product.id] == true,
                         onOpen = { Toast.makeText(context, product.title, Toast.LENGTH_SHORT).show() },
                         onFavorite = { favorites[product.id] = favorites[product.id] != true },
@@ -137,6 +140,7 @@ fun ProductListScreenFixed(onBack: () -> Unit) {
 @Composable
 private fun ProductRowFixed(
     product: Product,
+    index: Int,
     isFavorite: Boolean,
     onOpen: () -> Unit,
     onFavorite: () -> Unit,
@@ -157,6 +161,9 @@ private fun ProductRowFixed(
             .background(MaterialTheme.colorScheme.surface)
             .clickable(onClickLabel = stringResource(R.string.fx_open_details), onClick = onOpen)
             .semantics {
+                // LazyColumn reports the list size, but not each item's position: add it,
+                // so TalkBack can say "3 of 5" (the exact words depend on TalkBack settings).
+                collectionItemInfo = CollectionItemInfo(rowIndex = index, rowSpan = 1, columnIndex = 0, columnSpan = 1)
                 if (isFavorite) stateDescription = inFavorites
                 customActions = listOf(
                     CustomAccessibilityAction(favoriteLabel) { onFavorite(); true },

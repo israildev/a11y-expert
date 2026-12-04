@@ -149,6 +149,7 @@ with(holder) {
 - **Over-merging**: merging a whole section with several independent buttons makes them unreachable. Merge an item, not a screen.
 - **Hiding from TalkBack ≠ hiding from touch**: a hidden button still works for sighted touch users. That is intended, but make sure the custom action provides the same function.
 - **Order**: merged text is read in layout order. If the visual order is not the logical one, set an explicit description.
+- **Position in the list ("3 of 5") is missing in Compose**: `LazyColumn` reports the list size (`collectionInfo`) but sets no `collectionItemInfo` on its items, so TalkBack cannot say which item you are on. Add it on the item's focusable node: `Modifier.semantics { collectionItemInfo = CollectionItemInfo(rowIndex = index, rowSpan = 1, columnIndex = 0, columnSpan = 1) }` (use `itemsIndexed`). `RecyclerView` provides this by itself. Whether and how TalkBack speaks the position depends on its verbosity settings.
 
 ## Verify
 - TalkBack: one swipe per item; the actions menu (three-finger tap or the TalkBack menu, depending on device) lists the custom actions; each action works.
