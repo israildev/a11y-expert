@@ -29,7 +29,7 @@ If no pattern covers the case, use the API cheat sheet and the sources below, an
 
 In scope: screen readers (TalkBack), labels, roles and states, grouping and traversal, actions, touch targets, text fields and errors, live regions, font scaling.
 
-**Out of scope for now: color contrast and color choices.** Do not report contrast ratios or color palettes. If the user asks about them, say they are not covered yet and point to WCAG 2.2 (see Sources). Information that has no text alternative (for example a status shown only as a colored icon) is still in scope, because TalkBack users cannot get it.
+**Out of scope for now: color contrast and color choices.** (Google recommends at least 4.5:1 for text under 18sp, or bold under 14sp, and 3:1 otherwise. This plugin does not check it yet.) Do not report contrast ratios or color palettes. If the user asks about them, say they are not covered yet and point to WCAG 2.2 (see Sources). Information that has no text alternative (for example a status shown only as a colored icon) is still in scope, because TalkBack users cannot get it.
 
 ## Workflow
 
@@ -49,7 +49,9 @@ In scope: screen readers (TalkBack), labels, roles and states, grouping and trav
 
 - **Native first.** Prefer a standard component (`IconButton`, `Checkbox`, `TextInputLayout`, `Modifier.toggleable`) over hand-made semantics. Custom semantics or accessibility delegates are the fallback.
 - **Do not make it worse.** Most broken fixes add double announcements ("Delete button, button"), hide children that carry meaning, or break touch use. Check every fix for this.
-- **Describe purpose, not appearance.** "Add to favorites", not "heart icon".
+- **Describe purpose and result, not appearance.** "Add to favorites", not "heart icon". Never repeat the role ("Submit", not "Submit button"): expose the type with a role instead.
+- **Unique labels.** Each description should be unique, so users can tell repeated elements apart. List items get labels from their own content ("Delete Coffee beans", not twenty times "Delete").
+- **No `contentDescription` on text.** `Text` and `TextView` content is read automatically. A description replaces it and often makes things worse.
 - **Never invent APIs or guidelines.** If you are not sure an API exists or behaves as described, say so and point to the official docs. Do not quote guidelines you cannot cite.
 - **Localize.** Labels go into string resources, never hardcoded.
 - **TalkBack wording is approximate.** Announcements vary by TalkBack version, language and settings. Present them as "roughly".
@@ -64,7 +66,7 @@ Compose semantics live in `androidx.compose.ui.semantics`. View helpers live in 
 | Need | Compose | Views (XML / Kotlin) |
 |---|---|---|
 | Label for a non-text element | `Icon(..., contentDescription = "...")`, `Modifier.semantics { contentDescription = "..." }` | `android:contentDescription="@string/..."` |
-| Hide decorative element | `contentDescription = null` on `Icon`/`Image` | `android:importantForAccessibility="no"` |
+| Hide decorative element | `contentDescription = null` on `Icon`/`Image`; for other decorative nodes `Modifier.semantics { hideFromAccessibility() }` | `android:importantForAccessibility="no"` |
 | Role ("button", "checkbox"...) | `Modifier.clickable(role = Role.Button)`, `Modifier.semantics { role = Role.Button }` | Use the real widget class, or `AccessibilityDelegateCompat` → `info.className = Button::class.java.name` |
 | Custom click hint ("double-tap to…") | `Modifier.clickable(onClickLabel = "...")` | `ViewCompat.replaceAccessibilityAction(view, AccessibilityActionCompat.ACTION_CLICK, "...", null)` |
 | State ("on", "selected", "expanded") | `Modifier.semantics { stateDescription = "..." }`, `Modifier.toggleable/selectable` | `ViewCompat.setStateDescription(view, "...")`, `CompoundButton` for checked state |
@@ -77,7 +79,7 @@ Compose semantics live in `androidx.compose.ui.semantics`. View helpers live in 
 | Label for an input | `TextField(label = { Text("...") })` | `TextInputLayout` with `android:hint`, or `android:labelFor` on a label `TextView` |
 | Traversal order | `Modifier.semantics { isTraversalGroup = true }`, `traversalIndex = 1f` | `android:accessibilityTraversalBefore/After`, `ViewCompat.setAccessibilityPaneTitle` for panes |
 | Pane / screen title | `Modifier.semantics { paneTitle = "..." }` | `ViewCompat.setAccessibilityPaneTitle(view, "...")` |
-| Minimum touch target 48dp | `IconButton` / M3 components do it; else `Modifier.minimumInteractiveComponentSize()` | `android:minWidth/minHeight="48dp"`, padding, or `TouchDelegate` |
+| Minimum touch target 48dp | `Button`, `IconButton`, `ListItem` and other M3 components do it; for custom elements `Modifier.minimumInteractiveComponentSize()` or `Modifier.sizeIn(minWidth = 48.dp, minHeight = 48.dp)` | `android:minWidth/minHeight="48dp"`, padding, or `TouchDelegate` |
 | Unit tests | `composeTestRule.onNodeWithContentDescription(...)`, `SemanticsMatcher` | Espresso `AccessibilityChecks.enable()` (ATF) |
 
 ### Notes
@@ -96,7 +98,9 @@ Cite these. Paraphrase; do not copy text verbatim.
 - Compose semantics: https://developer.android.com/develop/ui/compose/accessibility/semantics
 - Compose merging and clearing: https://developer.android.com/develop/ui/compose/accessibility/merging-clearing
 - Compose traversal order: https://developer.android.com/develop/ui/compose/accessibility/traversal
-- Make apps more accessible (Views): https://developer.android.com/guide/topics/ui/accessibility/apps
+- Make apps more accessible (Compose-first core guidance: contrast, 48dp targets, descriptions): https://developer.android.com/guide/topics/ui/accessibility/apps
+- Make apps more accessible (Views): https://developer.android.com/guide/topics/ui/accessibility/views/apps-views
+- Principles for improving app accessibility: https://developer.android.com/guide/topics/ui/accessibility/principles
 - Test accessibility: https://developer.android.com/guide/topics/ui/accessibility/testing
 - Accessibility Test Framework (ATF): https://github.com/google/Accessibility-Test-Framework-for-Android
 - Accessibility Scanner: https://support.google.com/accessibility/android/answer/6376570

@@ -96,7 +96,7 @@ Avoid `View.announceForAccessibility`: it is deprecated as of API 36. Use a live
 - **Assertive everywhere**: interrupts whatever the user was listening to. Reserve it for urgent messages.
 - **Custom snackbars and banners** built with `AnimatedVisibility` and a timer: no announcement, and fixed short timeouts. Use the standard components, or add a polite live region and use `AccessibilityManager` recommended timeouts (`LocalAccessibilityManager.current?.calculateRecommendedTimeoutMillis(...)` in Compose).
 - **Critical action only in a snackbar** (e.g. "Retry" for a failed payment): also put it somewhere persistent.
-- **Spinner without a label**: "Unlabelled". Skeleton placeholders read as many empty items. Hide skeletons from accessibility, and expose one "Loading" label instead.
+- **Spinner without a label**: "Unlabelled". Skeleton placeholders read as many empty items. Hide skeletons from accessibility (`Modifier.semantics { hideFromAccessibility() }` in Compose, `importantForAccessibility="noHideDescendants"` in Views), and expose one "Loading" label instead.
 - **Double announcements**: live region plus a manual announcement plus a toast for the same event.
 - **Empty states shown only as an illustration**: provide text ("No orders yet").
 
@@ -108,3 +108,4 @@ Avoid `View.announceForAccessibility`: it is deprecated as of API 36. Use a live
 - WCAG 4.1.3 Status Messages; 2.2.1 Timing Adjustable; 1.1.1 Non-text Content
 - https://developer.android.com/develop/ui/compose/accessibility/semantics
 - https://developer.android.com/guide/topics/ui/accessibility/apps
+- https://developer.android.com/guide/topics/ui/accessibility/views/apps-views

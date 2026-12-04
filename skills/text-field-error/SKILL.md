@@ -124,3 +124,4 @@ Plain `EditText` without Material: link the visible label with `android:labelFor
 - WCAG 1.3.1 Info and Relationships, 3.3.1 Error Identification, 3.3.2 Labels or Instructions, 4.1.3 Status Messages
 - https://developer.android.com/develop/ui/compose/accessibility/semantics
 - https://developer.android.com/guide/topics/ui/accessibility/apps
+- https://developer.android.com/guide/topics/ui/accessibility/views/apps-views

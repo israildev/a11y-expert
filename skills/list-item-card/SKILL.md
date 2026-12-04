@@ -159,3 +159,4 @@ with(holder) {
 - WCAG 1.3.1 Info and Relationships, 2.5.1 Pointer Gestures, 4.1.2 Name, Role, Value
 - https://developer.android.com/develop/ui/compose/accessibility/merging-clearing
 - https://developer.android.com/guide/topics/ui/accessibility/apps
+- https://developer.android.com/guide/topics/ui/accessibility/views/apps-views

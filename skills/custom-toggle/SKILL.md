@@ -185,3 +185,4 @@ ViewCompat.setAccessibilityDelegate(binding.settingRow, object : AccessibilityDe
 - WCAG 4.1.2 Name, Role, Value; 2.5.8 Target Size (Minimum); 1.3.1 Info and Relationships
 - https://developer.android.com/develop/ui/compose/accessibility/semantics
 - https://developer.android.com/guide/topics/ui/accessibility/apps
+- https://developer.android.com/guide/topics/ui/accessibility/views/apps-views
