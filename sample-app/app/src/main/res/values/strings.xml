@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">a11y-doctor sample</string>
+    <string name="menu_title">a11y-doctor sample screens</string>
+    <string name="menu_subtitle">Each screen has intentional accessibility issues. Run /a11y-doctor:a11y-audit on it and compare with evals/expected-findings.md.</string>
+    <string name="menu_products">Products list (Compose)</string>
+    <string name="menu_signup">Sign-up form (Compose)</string>
+    <string name="menu_orders">Orders list (Views)</string>
+    <string name="menu_login">Login form (Views)</string>
+    <string name="menu_shop">Shop: tabs, filters, loading (Compose)</string>
+    <string name="menu_settings">Settings: switches, dialog, status (Views)</string>
+</resources>

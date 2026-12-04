@@ -1,0 +1,12 @@
+{
+  "name": "a11y-doctor",
+  "version": "0.1.0",
+  "description": "Android accessibility expert: finds TalkBack and accessibility issues and shows the correct fix for both Jetpack Compose and Android Views, with what TalkBack announces before and after.",
+  "author": {
+    "name": "Israil Zarbaliev"
+  },
+  "homepage": "https://github.com/israildev/a11y-doctor",
+  "repository": "https://github.com/israildev/a11y-doctor",
+  "license": "MIT",
+  "keywords": ["android", "accessibility", "a11y", "talkback", "jetpack-compose", "wcag"]
+}
