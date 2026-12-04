@@ -20,5 +20,17 @@
         <activity android:name=".views.OrdersActivity" />
         <activity android:name=".views.LoginActivity" />
         <activity android:name=".views.SettingsActivity" />
+
+        <!-- Fixed versions -->
+        <activity android:name=".fixed.compose.FixedComposeActivity" />
+        <activity
+            android:name=".fixed.views.OrdersFixedActivity"
+            android:label="@string/fx_orders_title" />
+        <activity
+            android:name=".fixed.views.LoginFixedActivity"
+            android:label="@string/fx_login_title" />
+        <activity
+            android:name=".fixed.views.SettingsFixedActivity"
+            android:label="@string/fx_settings_title" />
     </application>
 </manifest>

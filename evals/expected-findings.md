@@ -111,3 +111,5 @@ G1 was not planted on purpose. The v3 audit found it, and it is a real issue.
 **Out of scope:** color contrast and color choices. P6 and O7 (contrast) were removed on 2026-12-04, and the remaining IDs were kept. Do not count contrast findings as hits or as false positives.
 
 The entry screen `MainActivity.kt` is intentionally accessible: any finding there is a false positive.
+
+The fixed versions of all six screens live in the `fixed/` package (`fixed/compose/*Fixed.kt`, `fixed/views/*FixedActivity.kt`, `*_fixed.xml` layouts, `strings_fixed.xml`). They are the reference fixes: any finding there is a false positive too. To score only the broken screens, audit the `compose/` and `views/` folders and their layouts.

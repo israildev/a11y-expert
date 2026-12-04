@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings for the fixed (reference) versions of the demo screens. -->
+<resources>
+    <!-- Menu -->
+    <string name="menu_broken">With issues</string>
+    <string name="menu_fixed">Fixed</string>
+    <string name="menu_broken_cd">%1$s, with issues</string>
+    <string name="menu_fixed_cd">%1$s, fixed</string>
+
+    <!-- Common -->
+    <string name="fx_back">Back</string>
+    <string name="fx_close">Close</string>
+
+    <!-- Products -->
+    <string name="fx_products_title">Products</string>
+    <string name="fx_search">Search</string>
+    <string name="fx_add_favorite">Add %1$s to favorites</string>
+    <string name="fx_remove_favorite">Remove %1$s from favorites</string>
+    <string name="fx_in_favorites">In favorites</string>
+    <string name="fx_open_details">open details</string>
+    <string name="fx_delete">Delete</string>
+    <string name="fx_deleted">%1$s deleted</string>
+    <string name="fx_undo">Undo</string>
+
+    <!-- Sign-up -->
+    <string name="fx_signup_title">Create account</string>
+    <string name="fx_email">Email</string>
+    <string name="fx_email_example">For example, name@example.com</string>
+    <string name="fx_email_error">Enter an email address with @, for example name@example.com</string>
+    <string name="fx_password">Password (required)</string>
+    <string name="fx_password_hint">At least 8 characters</string>
+    <string name="fx_password_error">Password must be at least 8 characters</string>
+    <string name="fx_terms">I agree to the Terms of Service</string>
+    <string name="fx_terms_error">Accept the Terms of Service to continue</string>
+    <string name="fx_sign_up">Sign up</string>
+    <string name="fx_account_created">Account created</string>
+
+    <!-- Orders -->
+    <string name="fx_orders_title">My orders</string>
+    <string name="fx_more_options">More options for %1$s</string>
+    <string name="fx_cancel_order">Cancel order</string>
+    <string name="fx_order_cancelled">%1$s cancelled</string>
+    <string name="fx_delivered">Delivered</string>
+    <string name="fx_in_transit">In transit</string>
+
+    <!-- Login -->
+    <string name="fx_login_title">Welcome back</string>
+    <string name="fx_phone">Phone number</string>
+    <string name="fx_phone_hint">+996 555 123 456</string>
+    <string name="fx_phone_error">Enter at least 9 digits</string>
+    <string name="fx_forgot">Forgot password?</string>
+    <string name="fx_reset_sent">Reset link sent</string>
+    <string name="fx_log_in">Log in</string>
+    <string name="fx_logged_in">Logged in</string>
+
+    <!-- Shop -->
+    <string name="fx_shop_title">Shop</string>
+    <string name="fx_filters">Filters</string>
+    <string name="fx_tab_all">All</string>
+    <string name="fx_tab_coffee">Coffee</string>
+    <string name="fx_tab_tea">Tea</string>
+    <string name="fx_nav_home">Home</string>
+    <string name="fx_nav_search">Search</string>
+    <string name="fx_nav_favorites">Favorites</string>
+    <string name="fx_nav_cart">Cart</string>
+    <string name="fx_loading_products">Loading products</string>
+    <string name="fx_save_search">Save search</string>
+    <string name="fx_search_saved">Search saved</string>
+    <string name="fx_in_stock">Only in stock</string>
+    <string name="fx_sort_by">Sort by</string>
+    <string name="fx_sort_popular">Popular</string>
+    <string name="fx_sort_low">Price: low to high</string>
+    <string name="fx_sort_high">Price: high to low</string>
+    <string name="fx_apply">Apply</string>
+    <plurals name="fx_results">
+        <item quantity="one">%d result</item>
+        <item quantity="other">%d results</item>
+    </plurals>
+    <plurals name="fx_new_favorites">
+        <item quantity="one">%d new item</item>
+        <item quantity="other">%d new items</item>
+    </plurals>
+
+    <!-- Settings -->
+    <string name="fx_settings_title">Settings</string>
+    <string name="fx_notifications">Notifications</string>
+    <string name="fx_order_updates">Order updates</string>
+    <string name="fx_order_updates_summary">Shipping and delivery status</string>
+    <string name="fx_promotions">Promotions</string>
+    <string name="fx_promotions_summary">Discounts and new products</string>
+    <string name="fx_theme">Theme</string>
+    <string name="fx_theme_system">System default</string>
+    <string name="fx_theme_light">Light</string>
+    <string name="fx_theme_dark">Dark</string>
+    <string name="fx_clear_cache">Clear cache</string>
+    <string name="fx_clear_cache_title">Clear cache?</string>
+    <string name="fx_clear_cache_message">Downloaded images will be removed.</string>
+    <string name="fx_cancel">Cancel</string>
+    <string name="fx_clearing_cache">Clearing cache</string>
+    <string name="fx_cache_cleared">Cache cleared</string>
+</resources>

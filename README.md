@@ -61,7 +61,7 @@ The knowledge base is plain Markdown. Copy or submodule this repo and point your
 
 ## Try it on the sample app
 
-[`sample-app/`](sample-app) is a small Android app with **intentionally inaccessible** screens:
+[`sample-app/`](sample-app) is a small Android app. Every screen comes in **two versions**: one with intentional accessibility issues, and a fixed one built with the a11y-doctor patterns (package [`fixed/`](sample-app/app/src/main/java/dev/a11ydoctor/sample/fixed)). Open both with TalkBack on and hear the difference.
 
 | Screen | Stack | What's broken (examples) |
 |---|---|---|
@@ -76,13 +76,13 @@ The knowledge base is plain Markdown. Copy or submodule this repo and point your
 claude --plugin-dir .           # from the repo root, then: /a11y-doctor:a11y-audit sample-app/app/src/main
 ```
 
-Optional, to try the broken screens with TalkBack on a device:
+To compare both versions with TalkBack on a device:
 
 ```bash
 cd sample-app && ./gradlew installDebug
 ```
 
-Compare the result with the answer key in [`evals/expected-findings.md`](evals/expected-findings.md) (53 issues: 12 critical, 25 major, 16 minor).
+Compare the result with the answer key in [`evals/expected-findings.md`](evals/expected-findings.md) (53 issues: 12 critical, 25 major, 16 minor). The fixed screens should get no findings: anything reported there counts as a false positive.
 
 ## Each pattern contains
 
