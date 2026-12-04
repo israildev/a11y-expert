@@ -69,3 +69,27 @@
 - **Valid extra finding:** screens not titled (every screen is announced as the app name). It came from the new headings-structure pattern and was added to the key as G1.
 - **New patterns in action:** fixes use `NavigationBarItem` with a badge description, `selectableGroup` and `Role.RadioButton`, a whole-row `toggleable` with `Switch(onCheckedChange = null)`, `ModalBottomSheet`/`MaterialAlertDialogBuilder` instead of in-window overlays, a polite live region for result counts, and `SnackbarHost` instead of a custom banner.
 - **Follow-up applied:** the auditor's Critical definition now lists concrete examples (unlabeled control, reachable background behind a modal), to fix the 3 under-rated items. **Not re-run yet.**
+
+---
+
+# v4: plugin 0.2.0, installed from GitHub: 2026-12-04
+
+- **Run:** `claude -p "/a11y-doctor:a11y-audit app/src/main"` from inside `sample-app/`, using the plugin installed from the marketplace (no `--plugin-dir`). The plugin files and the answer key were both outside the working directory.
+- **Full report:** [2026-12-04-audit-report-v4-0.2.0.md](2026-12-04-audit-report-v4-0.2.0.md)
+- **Changes since v3:** patterns are separate skills, so no file permission is needed. The auditor's Critical definition now has examples.
+- **Pattern access:** no permission errors. Findings cite pattern skills.
+
+| Screen | Found | Partial | Missed |
+|---|---|---|---|
+| Products (Compose) | 8 / 8 | – | – |
+| Sign-up (Compose) | 9 / 10 | S9 (keyboard type only inside a fix) | – |
+| Orders (Views) | 8 / 8 | – | – |
+| Login (Views) | 7 / 7 | – | – |
+| Shop (Compose) | 12 / 12 | – | – |
+| Settings (Views) | 7 / 7 | – | – |
+| App-wide | 1 / 1 | – | – |
+| **Total** | **52 / 53** | 1 | **0** |
+
+- **Critical:** 12 / 12 found, **all 12 rated Critical**. In v3, 3 were rated Major.
+- **False positives:** 0. `MainActivity` was reported clean.
+- **Result:** in the hardest setup (installed plugin, headless, plugin outside the working directory), 0.2.0 matches the best earlier run and fixes the severity calibration.
