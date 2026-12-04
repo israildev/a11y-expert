@@ -47,12 +47,31 @@ Google's Android accessibility guidance, Material Design and WCAG 2.2.
 
 ### Claude Code
 
+1. Install [Claude Code](https://claude.com/claude-code).
+2. Open your Android project in a terminal and run `claude`.
+3. Add the marketplace and install the plugin:
+
+   ```
+   /plugin marketplace add israildev/a11y-expert
+   /plugin install a11y-expert@a11y-expert
+   ```
+
+4. If the commands below don't show up, restart Claude Code.
+
+### Usage
+
+Commands are namespaced with `a11y-expert:`.
+
 ```
-/plugin marketplace add israildev/a11y-expert
-/plugin install a11y-expert@a11y-expert
+/a11y-expert:a11y-audit app/src/main/java/com/example/checkout      # audit a screen or folder
+/a11y-expert:a11y-audit                                              # audit your current changes (git diff)
+/a11y-expert:a11y-fix icon-only favorite button in a LazyColumn row  # correct fix, Compose and Views
+/a11y-expert:a11y-explain TalkBack says "Unlabelled, button"          # why TalkBack says it
 ```
 
-Commands are namespaced: `/a11y-expert:a11y-fix`, `/a11y-expert:a11y-audit`, `/a11y-expert:a11y-explain`.
+You can also just ask in plain words, for example "Is this screen accessible with TalkBack?". The skills load automatically.
+
+To update later: `/plugin marketplace update a11y-expert`.
 
 ### Other assistants (Cursor, Copilot, Gemini CLI, Codex…)
 
