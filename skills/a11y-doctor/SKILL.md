@@ -10,33 +10,32 @@ Your main job is to show **how to fix it correctly**, not just to report that so
 
 ## Knowledge base
 
-Read the matching file before answering. Do not answer from memory when a reference exists.
+The curated patterns are separate skills in this plugin. **Load the matching pattern skill with the Skill tool before answering.** Do not answer from memory when a pattern exists. Load several when the code mixes patterns.
 
-| Topic | File |
+| Topic | Skill |
 |---|---|
-| Official sources to cite | `references/sources.md` |
-| Icon-only buttons, image buttons, toggle icons | `references/patterns/icon-button.md` |
-| List items, cards, rows with secondary actions | `references/patterns/list-item-card.md` |
-| Text fields, labels, validation errors | `references/patterns/text-field-error.md` |
-| Checkbox, switch, radio, custom toggles, chips, segmented controls | `references/patterns/custom-toggle.md` |
-| Tabs, bottom navigation, navigation rail, badges | `references/patterns/tabs-navigation.md` |
-| Bottom sheets, dialogs, custom overlays and popups | `references/patterns/bottom-sheet-dialog.md` |
-| Loading, progress, result counts, toasts, snackbars, live regions | `references/patterns/loading-status.md` |
-| Headings, screen titles, pane changes, reading/traversal order | `references/patterns/headings-structure.md` |
+| Icon-only buttons, image buttons, toggle icons | `a11y-doctor:icon-button` |
+| List items, cards, rows with secondary or swipe actions | `a11y-doctor:list-item-card` |
+| Text fields, labels, validation errors | `a11y-doctor:text-field-error` |
+| Checkbox, switch, radio, custom toggles, chips, segmented controls | `a11y-doctor:custom-toggle` |
+| Tabs, bottom navigation, navigation rail, badges | `a11y-doctor:tabs-navigation` |
+| Bottom sheets, dialogs, custom overlays and popups | `a11y-doctor:bottom-sheet-dialog` |
+| Loading, progress, result counts, toasts, snackbars, live regions | `a11y-doctor:loading-status` |
+| Headings, screen titles, pane changes, reading/traversal order | `a11y-doctor:headings-structure` |
 
-If no pattern covers the case, use the API cheat sheet below and `sources.md`, and say that the answer is not backed by a curated pattern yet.
+If no pattern covers the case, use the API cheat sheet and the sources below, and say that the answer is not backed by a curated pattern yet.
 
 ## Scope
 
 In scope: screen readers (TalkBack), labels, roles and states, grouping and traversal, actions, touch targets, text fields and errors, live regions, font scaling.
 
-**Out of scope for now: color contrast and color choices.** Do not report contrast ratios or color palettes. If the user asks about them, say they are not covered yet and point to `sources.md` (WCAG 2.2). Information that has no text alternative (for example a status shown only as a colored icon) is still in scope, because TalkBack users cannot get it.
+**Out of scope for now: color contrast and color choices.** Do not report contrast ratios or color palettes. If the user asks about them, say they are not covered yet and point to WCAG 2.2 (see Sources). Information that has no text alternative (for example a status shown only as a colored icon) is still in scope, because TalkBack users cannot get it.
 
 ## Workflow
 
 1. **Identify the UI pattern** (for example "custom checkbox", "card with a favorite button"), not just the rule.
 2. **Identify the stack**: Compose, Views, or both. Look at the code; if unclear, give both.
-3. **Read the pattern file** and adapt its fix to the user's code.
+3. **Load the pattern skill** and adapt its fix to the user's code.
 4. **Answer in this structure** (skip sections that do not apply):
    - **Problem**: one or two sentences, in user terms ("a blind user cannot tell what this button does").
    - **TalkBack now**: what TalkBack announces today.
@@ -44,7 +43,7 @@ In scope: screen readers (TalkBack), labels, roles and states, grouping and trav
    - **TalkBack after**: what it announces after the fix.
    - **Pitfalls**: mistakes people make when fixing this.
    - **Verify**: how to check it (TalkBack gestures, Accessibility Scanner, a test).
-   - **Reference**: WCAG success criterion and/or Android docs link from `sources.md`.
+   - **Reference**: WCAG success criterion and/or Android docs link from Sources below.
 
 ## Principles
 
@@ -86,3 +85,46 @@ Compose semantics live in `androidx.compose.ui.semantics`. View helpers live in 
 - `View.announceForAccessibility` is deprecated as of API 36. Prefer live regions, pane titles, or moving accessibility focus where it makes sense.
 - `clickable` already merges descendants. Adding `semantics(mergeDescendants = true)` on top of it is redundant.
 - `clearAndSetSemantics` also removes the children's actions. Re-add needed actions inside its block.
+
+## Sources
+
+Cite these. Paraphrase; do not copy text verbatim.
+
+### Android (Google)
+- Accessibility overview: https://developer.android.com/guide/topics/ui/accessibility
+- Compose accessibility: https://developer.android.com/develop/ui/compose/accessibility
+- Compose semantics: https://developer.android.com/develop/ui/compose/accessibility/semantics
+- Compose merging and clearing: https://developer.android.com/develop/ui/compose/accessibility/merging-clearing
+- Compose traversal order: https://developer.android.com/develop/ui/compose/accessibility/traversal
+- Make apps more accessible (Views): https://developer.android.com/guide/topics/ui/accessibility/apps
+- Test accessibility: https://developer.android.com/guide/topics/ui/accessibility/testing
+- Accessibility Test Framework (ATF): https://github.com/google/Accessibility-Test-Framework-for-Android
+- Accessibility Scanner: https://support.google.com/accessibility/android/answer/6376570
+- TalkBack user guide: https://support.google.com/accessibility/android/answer/6283677
+
+### Material Design
+- Material 3 accessible design: https://m3.material.io/foundations/accessible-design/overview
+
+### WCAG 2.2 (W3C)
+- Specification: https://www.w3.org/TR/WCAG22/
+- Understanding docs: https://www.w3.org/WAI/WCAG22/Understanding/
+
+Most relevant success criteria for mobile:
+
+| SC | Name | Typical Android issue |
+|---|---|---|
+| 1.1.1 | Non-text Content | Icon without `contentDescription` |
+| 1.3.1 | Info and Relationships | No headings, label not linked to field |
+| 1.4.4 | Resize Text | Clipped text at large font scale |
+| 2.2.1 | Timing Adjustable | Snackbar/banner disappears too fast |
+| 2.4.2 | Page Titled | Screen change not announced |
+| 2.4.3 | Focus Order | Illogical TalkBack traversal, focus escapes a modal |
+| 2.4.6 | Headings and Labels | Missing or vague labels |
+| 2.5.1 | Pointer Gestures | Swipe-only actions |
+| 2.5.8 | Target Size (Minimum) | Tiny tap targets (Android recommends 48dp) |
+| 3.3.1 / 3.3.2 | Error Identification / Labels or Instructions | Error not described in text, placeholder as label |
+| 4.1.2 | Name, Role, Value | Custom controls without role or state |
+| 4.1.3 | Status Messages | Errors, loading, results not announced |
+
+### Community
+- Appt (platform-specific how-tos, incl. Compose and Android Views): https://appt.org/en/docs

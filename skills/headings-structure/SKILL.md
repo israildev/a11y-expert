@@ -1,3 +1,8 @@
+---
+name: headings-structure
+description: Android accessibility pattern (TalkBack) for headings, screen titles, pane changes and reading/traversal order: heading semantics, announcing new screens, isTraversalGroup/traversalIndex and accessibilityTraversalAfter, in Compose and Views.
+---
+
 # Pattern: headings, screen titles and reading order
 
 Screen titles, section headers in long screens (settings, product details, profile), new screens or panes appearing, and the order in which TalkBack reads elements.

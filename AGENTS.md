@@ -5,17 +5,16 @@ accessibility and TalkBack support.
 
 Before proposing an accessibility fix, read the relevant file:
 
-- Principles, answer format and Compose ↔ View API cheat sheet: `skills/a11y-doctor/SKILL.md`
-- Sources to cite: `skills/a11y-doctor/references/sources.md`
-- Patterns: `skills/a11y-doctor/references/patterns/`
-  - `icon-button.md`: icon-only buttons and toggles
-  - `list-item-card.md`: list items, cards, secondary and swipe actions
-  - `text-field-error.md`: text fields, labels, validation errors
-  - `custom-toggle.md`: checkboxes, switches, radio groups, custom toggles
-  - `tabs-navigation.md`: tabs, bottom navigation, badges
-  - `bottom-sheet-dialog.md`: bottom sheets, dialogs, overlays
-  - `loading-status.md`: loading, progress, status messages, snackbars
-  - `headings-structure.md`: headings, screen titles, reading order
+- Principles, answer format, Compose ↔ View API cheat sheet and sources: `skills/a11y-doctor/SKILL.md`
+- Patterns (one folder per pattern, content in `SKILL.md`):
+  - `skills/icon-button/`: icon-only buttons and toggles
+  - `skills/list-item-card/`: list items, cards, secondary and swipe actions
+  - `skills/text-field-error/`: text fields, labels, validation errors
+  - `skills/custom-toggle/`: checkboxes, switches, radio groups, custom toggles
+  - `skills/tabs-navigation/`: tabs, bottom navigation, badges
+  - `skills/bottom-sheet-dialog/`: bottom sheets, dialogs, overlays
+  - `skills/loading-status/`: loading, progress, status messages, snackbars
+  - `skills/headings-structure/`: headings, screen titles, reading order
 
 Key rules:
 - Prefer standard components over custom semantics.

@@ -1,3 +1,8 @@
+---
+name: tabs-navigation
+description: Android accessibility pattern (TalkBack) for tabs, bottom navigation, navigation rail and badges: Tab role, selected state, icon/label duplication, badge descriptions, custom tab bars in Compose and Views.
+---
+
 # Pattern: tabs and bottom navigation
 
 Top tabs (`TabRow`, `TabLayout`), bottom navigation bars, navigation rails, and custom tab bars or segmented "pills" that switch content.

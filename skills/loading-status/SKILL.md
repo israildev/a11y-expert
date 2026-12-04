@@ -1,3 +1,8 @@
+---
+name: loading-status
+description: Android accessibility pattern (TalkBack) for loading indicators, progress, result counts, empty states, toasts, snackbars and live regions: announcing status changes, polite vs assertive, accessible timeouts, in Compose and Views.
+---
+
 # Pattern: loading, progress and status messages
 
 Spinners, progress bars, "loading…" placeholders and skeletons, search result counts, empty states, toasts, snackbars, "saved" confirmations, and any message that appears without the user moving focus.

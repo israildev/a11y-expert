@@ -1,3 +1,8 @@
+---
+name: list-item-card
+description: Android accessibility pattern (TalkBack) for list items and cards in LazyColumn or RecyclerView: grouping into one focus stop, click labels, custom accessibility actions for secondary and swipe-to-delete actions, recycled view pitfalls.
+---
+
 # Pattern: list item / card
 
 A row or card that shows several pieces of information (title, subtitle, price, date, avatar) and is usually clickable. Often has secondary actions: favorite, delete, more menu, swipe-to-delete.

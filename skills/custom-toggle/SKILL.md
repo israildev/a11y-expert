@@ -1,3 +1,8 @@
+---
+name: custom-toggle
+description: Android accessibility pattern (TalkBack) for checkboxes, switches, radio groups, filter chips, segmented controls and custom toggles: whole-row toggles, roles, checked/selected state, grouping, in Compose and Views.
+---
+
 # Pattern: checkbox, switch, radio (incl. custom ones)
 
 Settings rows with a switch, "I agree" checkboxes, filter chips, single-choice lists, segmented controls, and hand-drawn toggles from a design system.
@@ -80,7 +85,7 @@ Column(Modifier.selectableGroup()) {                // groups options for TalkBa
 }
 ```
 
-Segmented control or filter chips with single choice: treat as a radio group (`selectableGroup` + `selectable(role = Role.RadioButton)`, or `Role.Tab` if it switches content; see `tabs-navigation.md`). Multi-select chips: `FilterChip` already exposes selected state. For custom chips use `toggleable(role = Role.Checkbox)`.
+Segmented control or filter chips with single choice: treat as a radio group (`selectableGroup` + `selectable(role = Role.RadioButton)`, or `Role.Tab` if it switches content; see the `a11y-doctor:tabs-navigation` skill). Multi-select chips: `FilterChip` already exposes selected state. For custom chips use `toggleable(role = Role.Checkbox)`.
 
 Custom state wording (when "on/off" is not enough, e.g. "Muted"): `Modifier.semantics { stateDescription = "Muted" }`.
 

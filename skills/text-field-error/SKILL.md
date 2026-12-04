@@ -1,3 +1,8 @@
+---
+name: text-field-error
+description: Android accessibility pattern (TalkBack) for text fields and forms: persistent labels, TextInputLayout, placeholder-as-label pitfalls, error semantics and how validation errors are announced, in Compose and Views.
+---
+
 # Pattern: text field with label and validation error
 
 Login, registration, payment, any form.

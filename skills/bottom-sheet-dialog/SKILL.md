@@ -1,3 +1,8 @@
+---
+name: bottom-sheet-dialog
+description: Android accessibility pattern (TalkBack) for bottom sheets, dialogs and custom overlays: focus moving into the overlay, hiding background content, pane titles, accessible dismissal and back handling, in Compose and Views.
+---
+
 # Pattern: bottom sheets, dialogs and overlays
 
 Modal bottom sheets (filters, pickers, share sheets), alert dialogs, full-screen dialogs, custom overlays and popups drawn on top of a screen.
@@ -114,7 +119,7 @@ Add a labeled close button in the sheet header, and handle back with an `OnBackP
 - **Drag-only or scrim-only dismissal**: no close button, no back handling.
 - **Replacing the Material drag handle** with a plain `Box`: you lose its expand/collapse/dismiss actions.
 - **Title not marked as a heading**, or no title at all.
-- **Using a dialog for non-blocking info**: prefer a snackbar (see `loading-status.md`).
+- **Using a dialog for non-blocking info**: prefer a snackbar (see the `a11y-doctor:loading-status` skill).
 - **Focus lost on close**: focus jumps to the top of the screen. Verify where it lands, and keep the trigger element in the layout.
 - **Nested scrolling content without a scroll action**: use standard scrollable containers so TalkBack can scroll them.
 

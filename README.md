@@ -23,7 +23,8 @@ Google's Android accessibility guidance, Material Design and WCAG 2.2.
 | `/a11y-doctor:a11y-audit <file / folder / diff>` | Prioritized audit report with fixes |
 | `/a11y-doctor:a11y-explain <what TalkBack says>` | Why TalkBack announces it that way |
 | `a11y-auditor` agent | Reviews screens or merge requests |
-| Knowledge base | UI patterns, Compose ↔ View API cheat sheet, sources |
+| Pattern skills | 8 UI patterns, each its own skill (`a11y-doctor:icon-button`, `a11y-doctor:custom-toggle`, …), loaded automatically when relevant |
+| Core skill | Principles, answer format, Compose ↔ View API cheat sheet, sources |
 
 ### Pattern catalog
 
@@ -56,7 +57,7 @@ Commands are namespaced: `/a11y-doctor:a11y-fix`, `/a11y-doctor:a11y-audit`, `/a
 ### Other assistants (Cursor, Copilot, Gemini CLI, Codex…)
 
 The knowledge base is plain Markdown. Copy or submodule this repo and point your assistant at
-[`AGENTS.md`](AGENTS.md), which links to the patterns in `skills/a11y-doctor/references/`.
+[`AGENTS.md`](AGENTS.md), which links to the pattern files in `skills/`.
 
 ## Try it on the sample app
 

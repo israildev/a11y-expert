@@ -1,3 +1,8 @@
+---
+name: icon-button
+description: Android accessibility pattern (TalkBack) for icon-only buttons and icon toggles: Compose IconButton/IconToggleButton and View ImageButton labels, roles, toggle state, 48dp touch targets. Use when fixing or reviewing an unlabeled, icon-only or too-small button.
+---
+
 # Pattern: icon-only button
 
 Buttons with an icon and no visible text: delete, share, close, back, favorite, overflow menu.
@@ -109,7 +114,7 @@ ViewCompat.setStateDescription(
 - **Changing the label instead of the state** for toggles: "Add to favorites" ↔ "Remove from favorites" can work, but do not combine it with a state too ("Remove from favorites, checked" is confusing). Pick one approach.
 - **Hardcoded strings**: break localization.
 - **Visual-only enlargement**: making the icon bigger without enlarging the clickable area does not help.
-- **Same label for different buttons in a list**: "Delete" ×20. Add context where needed: `"Delete ${item.title}"`, or use custom actions on the row (see `list-item-card.md`).
+- **Same label for different buttons in a list**: "Delete" ×20. Add context where needed: `"Delete ${item.title}"`, or use custom actions on the row (see the `a11y-doctor:list-item-card` skill).
 
 ## Verify
 - TalkBack: swipe to the button and listen; double-tap triggers the action.
